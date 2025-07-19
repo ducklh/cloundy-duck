@@ -53,9 +53,9 @@ const LoveCounter: React.FC = () => {
                         <div className="text-sm text-gray-600">Giây</div>
                     </div>
                 </div>
-                <p className="text-gray-600 mt-4 text-sm">
+                {/* <p className="text-gray-600 mt-4 text-sm">
                     Kể từ ngày 19 tháng 7 năm 2024 ❤️
-                </p>
+                </p> */}
             </div>
         </div>
     );

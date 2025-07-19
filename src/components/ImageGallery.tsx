@@ -1,246 +1,253 @@
 import React from 'react';
+import LoveAnimationGallery from './LoveAnimationGallery';
+import LoveAnimation from './LoveAnimation';
+import LoveAnimation3 from './LoveAnimation3';
+import LoveAnimation1 from './LoveAnimation1';
+import LoveAnimation2 from './LoveAnimation2';
+import LoveAnimation4 from './LoveAnimation4';
+import LoveAnimation5 from './LoveAnimation5';
 
 const ImageGallery: React.FC = () => {
     const images = [
         {
             id: 1,
-            title: "Khoảnh khắc đẹp",
-            description: "Những kỷ niệm đáng nhớ",
-            image: "/album/0.png"
+            title: "19/07/2024",
+            description: "Lần đầu gặp em",
+            image: "/album/0.jpg"
         },
         {
             id: 2,
-            title: "Thời gian bên nhau",
-            description: "Những khoảnh khắc quý giá",
-            image: "/album/1.png"
+            title: "11/05/2025",
+            description: "Sinh nhật em",
+            image: "/album/1.jpg"
         },
         {
             id: 3,
-            title: "Kỷ niệm ngọt ngào",
+            title: "Cùng đi Hội An",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/2.png"
+            image: "/album/2.jpg"
         },
         {
             id: 4,
-            title: "Những khoảnh khắc đẹp",
+            title: "Vincom",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/3.png"
+            image: "/album/3.jpg"
         },
         {
             id: 5,
-            title: "Kỷ niệm đáng nhớ",
+            title: "Vincom",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/4.png"
+            image: "/album/4.jpg"
         },
         {
             id: 6,
-            title: "Thời gian yêu nhau",
+            title: "Album ảnh hồi bé của em",
             description: "Những khoảnh khắc ngọt ngào",
-            image: "/album/5.png"
+            image: "/album/5.jpg"
         },
         {
             id: 7,
             title: "Kỷ niệm đẹp",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/6.png"
+            image: "/album/6.jpg"
         },
         {
             id: 8,
-            title: "Khoảnh khắc quý giá",
+            title: "Jia Coffee",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/7.png"
+            image: "/album/7.jpg"
         },
         {
             id: 9,
             title: "Những kỷ niệm đẹp",
             description: "Những khoảnh khắc đáng nhớ",
-            image: "/album/8.png"
+            image: "/album/8.jpg"
         },
         {
             id: 10,
             title: "Thời gian bên nhau",
             description: "Những trải nghiệm ngọt ngào",
-            image: "/album/9.png"
+            image: "/album/9.jpg"
         },
         {
             id: 11,
             title: "Kỷ niệm tuyệt vời",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/10.png"
+            image: "/album/10.jpg"
         },
         {
             id: 12,
             title: "Khoảnh khắc đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/11.png"
+            image: "/album/11.jpg"
         },
         {
             id: 13,
             title: "Những kỷ niệm đáng nhớ",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/12.png"
+            image: "/album/12.jpg"
         },
         {
             id: 14,
             title: "Thời gian yêu nhau",
             description: "Những khoảnh khắc ngọt ngào",
-            image: "/album/13.png"
+            image: "/album/13.jpg"
         },
         {
             id: 15,
             title: "Kỷ niệm quý giá",
             description: "Những khoảnh khắc đẹp",
-            image: "/album/14.png"
+            image: "/album/14.jpg"
         },
         {
             id: 16,
             title: "Khoảnh khắc đáng nhớ",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/15.png"
+            image: "/album/15.jpg"
         },
         {
             id: 17,
             title: "Thời gian bên nhau",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/16.png"
+            image: "/album/16.jpg"
         },
         {
             id: 18,
             title: "Kỷ niệm đẹp",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/17.png"
+            image: "/album/17.jpg"
         },
         {
             id: 19,
             title: "Những khoảnh khắc đẹp",
             description: "Những trải nghiệm ngọt ngào",
-            image: "/album/19.png"
+            image: "/album/19.jpg"
         },
         {
             id: 20,
             title: "Kỷ niệm tuyệt vời",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/20.png"
+            image: "/album/20.jpg"
         },
         {
             id: 21,
             title: "Thời gian yêu nhau",
             description: "Những khoảnh khắc đáng nhớ",
-            image: "/album/21.png"
+            image: "/album/21.jpg"
         },
         {
             id: 22,
             title: "Khoảnh khắc quý giá",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/22.png"
+            image: "/album/22.jpg"
         },
         {
             id: 23,
             title: "Những kỷ niệm đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/23.png"
+            image: "/album/23.jpg"
         },
         {
             id: 24,
             title: "Kỷ niệm đáng nhớ",
             description: "Những khoảnh khắc ngọt ngào",
-            image: "/album/24.png"
+            image: "/album/24.jpg"
         },
         {
             id: 25,
             title: "Thời gian bên nhau",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/25.png"
+            image: "/album/25.jpg"
         },
         {
             id: 26,
             title: "Khoảnh khắc đẹp",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/26.png"
+            image: "/album/26.jpg"
         },
         {
             id: 27,
             title: "Những kỷ niệm đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/27.png"
+            image: "/album/27.jpg"
         },
         {
             id: 28,
             title: "Kỷ niệm tuyệt vời",
             description: "Những khoảnh khắc đáng nhớ",
-            image: "/album/28.png"
+            image: "/album/28.jpg"
         },
         {
             id: 29,
             title: "Thời gian yêu nhau",
             description: "Những trải nghiệm ngọt ngào",
-            image: "/album/29.png"
+            image: "/album/29.jpg"
         },
         {
             id: 30,
             title: "Khoảnh khắc quý giá",
             description: "Những khoảnh khắc đẹp",
-            image: "/album/30.png"
+            image: "/album/30.jpg"
         },
         {
             id: 31,
             title: "Những kỷ niệm đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/31.png"
+            image: "/album/31.jpg"
         },
         {
             id: 32,
             title: "Kỷ niệm đáng nhớ",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/32.png"
+            image: "/album/32.jpg"
         },
         {
             id: 33,
             title: "Thời gian bên nhau",
             description: "Những trải nghiệm tuyệt vời",
-            image: "/album/33.png"
+            image: "/album/33.jpg"
         },
         {
             id: 34,
             title: "Khoảnh khắc đẹp",
             description: "Những khoảnh khắc ngọt ngào",
-            image: "/album/34.png"
+            image: "/album/34.jpg"
         },
         {
             id: 35,
             title: "Những kỷ niệm đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/35.png"
+            image: "/album/35.jpg"
         },
         {
             id: 36,
             title: "Kỷ niệm tuyệt vời",
             description: "Những khoảnh khắc đáng nhớ",
-            image: "/album/36.png"
+            image: "/album/36.jpg"
         },
         {
             id: 37,
             title: "Thời gian yêu nhau",
             description: "Những trải nghiệm ngọt ngào",
-            image: "/album/37.png"
+            image: "/album/37.jpg"
         },
         {
             id: 38,
             title: "Khoảnh khắc quý giá",
             description: "Những khoảnh khắc đẹp",
-            image: "/album/38.png"
+            image: "/album/38.jpg"
         },
         {
             id: 39,
             title: "Những kỷ niệm đẹp",
             description: "Chia sẻ niềm vui cùng nhau",
-            image: "/album/39.png"
+            image: "/album/39.jpg"
         },
         {
             id: 40,
             title: "Kỷ niệm đáng nhớ",
             description: "Những khoảnh khắc quý giá",
-            image: "/album/40.png"
+            image: "/album/40.jpg"
         },
     ];
 
@@ -257,31 +264,55 @@ const ImageGallery: React.FC = () => {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {images.map((item) => (
-                        <div
-                            key={item.id}
-                            className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
-                        >
-                            <div className="relative overflow-hidden">
-                                <img
-                                    src={item.image}
-                                    alt={item.title}
-                                    className="w-full h-96 object-cover object-center group-hover:scale-105 transition-transform duration-300"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    {images.map((item, index) => (
+                        <React.Fragment key={item.id}>
+                            <div className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 group">
+                                <div className="relative overflow-hidden">
+                                    <img
+                                        src={item.image}
+                                        alt={item.title}
+                                        className="w-full h-96 object-cover object-center group-hover:scale-105 transition-transform duration-300"
+                                    />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                                </div>
+                                <div className="p-6">
+                                    <h3 className="text-xl font-semibold text-pink-custom-800 mb-2">
+                                        {item.title}
+                                    </h3>
+                                    <p className="text-gray-600">
+                                        {item.description}
+                                    </p>
+                                    {/* <button className="mt-4 px-6 py-2 bg-pink-custom-500 text-white rounded-lg hover:bg-pink-custom-600 transition-colors duration-200">
+                                        Xem thêm
+                                    </button> */}
+                                </div>
                             </div>
-                            <div className="p-6">
-                                <h3 className="text-xl font-semibold text-pink-custom-800 mb-2">
-                                    {item.title}
-                                </h3>
-                                <p className="text-gray-600">
-                                    {item.description}
-                                </p>
-                                {/* <button className="mt-4 px-6 py-2 bg-pink-custom-500 text-white rounded-lg hover:bg-pink-custom-600 transition-colors duration-200">
-                                    Xem thêm
-                                </button> */}
-                            </div>
-                        </div>
+
+                            {/* Chèn LoveAnimation sau mỗi 6 ảnh */}
+                            {(index + 1) % 6 === 0 && (
+                                <div className="col-span-full mt-16">
+                                    <div className="text-center mb-8">
+                                        <h3 className="text-3xl font-bold text-pink-600 mb-4">
+                                            💕 Tình yêu của chúng ta 💕
+                                        </h3>
+                                        <p className="text-gray-600 text-lg">
+                                            Những trái tim đang nhảy múa vì tình yêu
+                                        </p>
+                                    </div>
+                                    {(() => {
+                                        const animationIndex = Math.floor((index + 1) / 6) - 1;
+                                        const animations = [
+                                            <LoveAnimation key="love" />,
+                                            <LoveAnimation1 key="love1" />,
+                                            <LoveAnimation2 key="love2" />,
+                                            <LoveAnimation3 key="love3" />,
+                                            <LoveAnimation4 key="love4" />
+                                        ];
+                                        return animations[animationIndex % animations.length];
+                                    })()}
+                                </div>
+                            )}
+                        </React.Fragment>
                     ))}
                 </div>
 
@@ -291,6 +322,13 @@ const ImageGallery: React.FC = () => {
                     </button>
                 </div> */}
             </div>
+
+            {/* Love Animation Gallery */}
+            {/* <LoveAnimation1 />
+            <LoveAnimation2 />
+            <LoveAnimation3 />
+            <LoveAnimation4 /> */}
+            {/* <LoveAnimation5 /> */}
         </section>
     );
 };
