@@ -30,34 +30,33 @@ const LoveCounter: React.FC = () => {
     }, []);
 
     return (
-        <div className="bg-gradient-to-r from-pink-100 to-purple-100 py-8 px-4">
-            <div className="container mx-auto text-center">
-                <h2 className="text-3xl font-bold text-pink-600 mb-6">
-                    💕 Đồng hồ tình yêu 💕
-                </h2>
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-                    <div className="bg-white rounded-lg shadow-lg p-4">
-                        <div className="text-4xl font-bold text-pink-500">{timeElapsed.days}</div>
-                        <div className="text-sm text-gray-600">Ngày</div>
+        <section className="love-clock" aria-label="Thời gian bên nhau">
+            <div className="love-clock__inner">
+                <div className="love-clock__intro">
+                    <p className="section-heading__eyebrow">Từ ngày 19 tháng 7, 2024</p>
+                    <h2>Mình đã bên nhau</h2>
+                    <p>Và còn nhiều ngày thật đẹp phía trước.</p>
+                </div>
+                <div className="love-clock__values" aria-live="off">
+                    <div className="love-clock__unit">
+                        <span className="love-clock__value">{timeElapsed.days}</span>
+                        <span className="love-clock__label">Ngày</span>
                     </div>
-                    <div className="bg-white rounded-lg shadow-lg p-4">
-                        <div className="text-4xl font-bold text-purple-500">{timeElapsed.hours}</div>
-                        <div className="text-sm text-gray-600">Giờ</div>
+                    <div className="love-clock__unit">
+                        <span className="love-clock__value">{timeElapsed.hours}</span>
+                        <span className="love-clock__label">Giờ</span>
                     </div>
-                    <div className="bg-white rounded-lg shadow-lg p-4">
-                        <div className="text-4xl font-bold text-pink-400">{timeElapsed.minutes}</div>
-                        <div className="text-sm text-gray-600">Phút</div>
+                    <div className="love-clock__unit">
+                        <span className="love-clock__value">{timeElapsed.minutes}</span>
+                        <span className="love-clock__label">Phút</span>
                     </div>
-                    <div className="bg-white rounded-lg shadow-lg p-4">
-                        <div className="text-4xl font-bold text-purple-400">{timeElapsed.seconds}</div>
-                        <div className="text-sm text-gray-600">Giây</div>
+                    <div className="love-clock__unit">
+                        <span className="love-clock__value">{timeElapsed.seconds}</span>
+                        <span className="love-clock__label">Giây</span>
                     </div>
                 </div>
-                {/* <p className="text-gray-600 mt-4 text-sm">
-                    Kể từ ngày 19 tháng 7 năm 2024 ❤️
-                </p> */}
             </div>
-        </div>
+        </section>
     );
 };
 
