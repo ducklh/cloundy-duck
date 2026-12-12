@@ -3,7 +3,6 @@ import Header from './components/Header';
 import SlideBanner from './components/SlideBanner';
 import LoveCounter from './components/LoveCounter';
 import ImageGallery from './components/ImageGallery';
-import BackgroundMusic from './components/BackgroundMusic';
 import './App.css';
 
 function App() {
@@ -21,7 +20,6 @@ function App() {
           </p>
         </div>
       </footer>
-      <BackgroundMusic />
     </div>
   );
 }
